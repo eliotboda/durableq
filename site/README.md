@@ -1,7 +1,7 @@
 # DurableQ site
 
 Static documentation site for DurableQ, built with Astro and published to GitHub Pages at
-<https://eliot-2006.github.io/durableq/>. There is no backend, no analytics and no third-party font or script
+<https://eliotboda.github.io/durableq/>. There is no backend, no analytics and no third-party font or script
 host: every page is prerendered HTML, a little client-side TypeScript, and a system font stack.
 
 ## Run it locally

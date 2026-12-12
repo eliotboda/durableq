@@ -340,7 +340,7 @@ All 7 invariants PASSED
 
 ```
 durableq/
-├─ go.mod                     module github.com/Eliot-2006/durableq
+├─ go.mod                     module github.com/eliotboda/durableq
 ├─ client.go                  Enqueue, EnqueueTx
 ├─ worker.go                  Worker, poll loop, job runner, heartbeat, shutdown
 ├─ queries.go                 all SQL in one place

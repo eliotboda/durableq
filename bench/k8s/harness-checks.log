@@ -15,4 +15,4 @@
 === RUN   TestFreshWorkerWindowIncludesItsOwnIdleSetup
 --- PASS: TestFreshWorkerWindowIncludesItsOwnIdleSetup (0.00s)
 PASS
-ok  	github.com/Eliot-2006/durableq/test/k8s	1.396s
+ok  	github.com/eliotboda/durableq/test/k8s	1.396s

@@ -2,7 +2,7 @@ package metrics
 
 import (
 	"context"
-	"github.com/Eliot-2006/durableq"
+	"github.com/eliotboda/durableq"
 	"github.com/prometheus/client_golang/prometheus"
 	"net/http/httptest"
 	"strings"

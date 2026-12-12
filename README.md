@@ -4,12 +4,12 @@
 
 DurableQ uses `FOR UPDATE SKIP LOCKED` to distribute work across concurrent workers and reclaim jobs after crashes. Run it as a Go library or deploy the HTTP API and workers on Kubernetes with Helm, KEDA autoscaling, and Prometheus/Grafana observability; PostgreSQL remains the only coordinator.
 
-[![ci](https://github.com/Eliot-2006/durableq/actions/workflows/ci.yml/badge.svg)](https://github.com/Eliot-2006/durableq/actions/workflows/ci.yml)
+[![ci](https://github.com/eliotboda/durableq/actions/workflows/ci.yml/badge.svg)](https://github.com/eliotboda/durableq/actions/workflows/ci.yml)
 [![Go 1.27.3](https://img.shields.io/badge/Go-1.27.3-007d9c)](go.mod)
 [![PostgreSQL 17](https://img.shields.io/badge/PostgreSQL-17-4169e1)](docker-compose.yml)
 [![MIT license](https://img.shields.io/badge/license-MIT-555555)](LICENSE)
 
-[Docs](docs/design.md) · [Benchmarks](docs/results.md) · [Kubernetes](docs/kubernetes.md) · [Site](https://eliot-2006.github.io/durableq/)
+[Docs](docs/design.md) · [Benchmarks](docs/results.md) · [Kubernetes](docs/kubernetes.md) · [Site](https://eliotboda.github.io/durableq/)
 
 ## Engineering highlights
 
@@ -69,7 +69,7 @@ These are single-laptop measurements, one run per cell, without confidence inter
 
 The chaos harness kills real worker processes, stalls them past their leases, interrupts database connections and restarts Postgres. After draining, it checks I1–I7 in SQL, including final ownership of each transactional effect. Re-executions are expected under at-least-once delivery. A stale attempt cannot commit its database transition or transactional effects; fencing cannot undo an external side effect the handler already performed. See the [demo transcript](docs/results.md#chaos-demo-transcript), [injected fencing-bug experiment](docs/results.md#the-checker-catches-a-fencing-bug), and [Kubernetes chaos chart](docs/results-k8s.md#chaos-nine-scenarios-i1i7-hold-in-every-run).
 
-Try it: [deterministic simulation of lease expiry and fencing](https://eliot-2006.github.io/durableq/reliability/).
+Try it: [deterministic simulation of lease expiry and fencing](https://eliotboda.github.io/durableq/reliability/).
 
 <img src="site/public/media/terminal-demo.gif" alt="Terminal recording of a real durableq demo run: 3,000 jobs across 4 worker processes while the harness SIGKILLs workers, kills their database connections, stalls them past their leases and restarts them; the queue drains and all seven invariant checks print PASS." width="880">
 
@@ -158,6 +158,6 @@ w.Run(ctx) // until ctx is cancelled; then drains for ShutdownGrace and releases
 - [Kubernetes guide](docs/kubernetes.md) — Helm, API, KEDA, Prometheus and Grafana
 - [Kubernetes results](docs/results-k8s.md) — replica matrix, fault scenarios, recovery and autoscaling
 - [Requirements and decisions](docs/PRD.md) · [Kubernetes plan](docs/kubernetes-plan.md) · [Implementation plan](docs/IMPLEMENTATION_PLAN.md) · [Engineering log](docs/PROGRESS.md)
-- [GitHub Pages site](https://eliot-2006.github.io/durableq/) · [Regenerate results and charts](tools/resultsgen/README.md)
+- [GitHub Pages site](https://eliotboda.github.io/durableq/) · [Regenerate results and charts](tools/resultsgen/README.md)
 
 MIT licensed. See [LICENSE](LICENSE).

@@ -17,7 +17,7 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/Eliot-2006/durableq/internal/failpoint"
+	"github.com/eliotboda/durableq/internal/failpoint"
 )
 
 // Job is what a handler receives. Attempt is the fencing token (1-based).

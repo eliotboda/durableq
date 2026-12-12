@@ -76,7 +76,7 @@
 === RUN   TestWorkersClaimOnlyRegisteredKinds
 --- PASS: TestWorkersClaimOnlyRegisteredKinds (0.28s)
 PASS
-ok  	github.com/Eliot-2006/durableq	14.026s
+ok  	github.com/eliotboda/durableq	14.026s
 === RUN   TestHealthcheck
 === RUN   TestHealthcheck/OK
 === RUN   TestHealthcheck/No_Content
@@ -90,19 +90,19 @@ ok  	github.com/Eliot-2006/durableq	14.026s
 === RUN   TestHTTPListenerAndShutdown
 --- PASS: TestHTTPListenerAndShutdown (0.00s)
 PASS
-ok  	github.com/Eliot-2006/durableq/cmd/durableq	1.225s
+ok  	github.com/eliotboda/durableq/cmd/durableq	1.225s
 === RUN   TestAPI
 --- PASS: TestAPI (0.04s)
 PASS
-ok  	github.com/Eliot-2006/durableq/internal/api	1.268s
-?   	github.com/Eliot-2006/durableq/internal/demo	[no test files]
-?   	github.com/Eliot-2006/durableq/internal/failpoint	[no test files]
+ok  	github.com/eliotboda/durableq/internal/api	1.268s
+?   	github.com/eliotboda/durableq/internal/demo	[no test files]
+?   	github.com/eliotboda/durableq/internal/failpoint	[no test files]
 === RUN   TestWorkerMetrics
 --- PASS: TestWorkerMetrics (0.00s)
 PASS
-ok  	github.com/Eliot-2006/durableq/internal/metrics	1.195s
+ok  	github.com/eliotboda/durableq/internal/metrics	1.195s
 === RUN   TestUpIsIdempotentAndConcurrencySafe
 --- PASS: TestUpIsIdempotentAndConcurrencySafe (0.03s)
 PASS
-ok  	github.com/Eliot-2006/durableq/internal/migrate	1.232s
-?   	github.com/Eliot-2006/durableq/internal/testdb	[no test files]
+ok  	github.com/eliotboda/durableq/internal/migrate	1.232s
+?   	github.com/eliotboda/durableq/internal/testdb	[no test files]

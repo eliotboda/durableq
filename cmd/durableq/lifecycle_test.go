@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Eliot-2006/durableq"
-	"github.com/Eliot-2006/durableq/internal/testdb"
+	"github.com/eliotboda/durableq"
+	"github.com/eliotboda/durableq/internal/testdb"
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
 )

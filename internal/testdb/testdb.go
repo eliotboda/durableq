@@ -13,7 +13,7 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/Eliot-2006/durableq/internal/migrate"
+	"github.com/eliotboda/durableq/internal/migrate"
 )
 
 // New returns a pool whose search_path is a fresh schema, migrated with

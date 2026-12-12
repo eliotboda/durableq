@@ -1,4 +1,4 @@
-module github.com/Eliot-2006/durableq
+module github.com/eliotboda/durableq
 
 go 1.27.3
 

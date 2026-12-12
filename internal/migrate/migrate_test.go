@@ -7,9 +7,9 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/Eliot-2006/durableq"
-	"github.com/Eliot-2006/durableq/internal/migrate"
-	"github.com/Eliot-2006/durableq/internal/testdb"
+	"github.com/eliotboda/durableq"
+	"github.com/eliotboda/durableq/internal/migrate"
+	"github.com/eliotboda/durableq/internal/testdb"
 )
 
 func TestUpIsIdempotentAndConcurrencySafe(t *testing.T) {

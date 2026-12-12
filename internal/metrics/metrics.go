@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/Eliot-2006/durableq"
+	"github.com/eliotboda/durableq"
 	"github.com/prometheus/client_golang/prometheus"
 	"github.com/prometheus/client_golang/prometheus/collectors"
 	"github.com/prometheus/client_golang/prometheus/promhttp"

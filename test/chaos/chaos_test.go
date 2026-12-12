@@ -16,8 +16,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Eliot-2006/durableq/internal/demo"
-	"github.com/Eliot-2006/durableq/internal/failpoint"
+	"github.com/eliotboda/durableq/internal/demo"
+	"github.com/eliotboda/durableq/internal/failpoint"
 )
 
 var (

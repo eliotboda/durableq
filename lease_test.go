@@ -19,7 +19,7 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/Eliot-2006/durableq/internal/testdb"
+	"github.com/eliotboda/durableq/internal/testdb"
 )
 
 var quietLog = slog.New(slog.NewTextHandler(io.Discard, nil))

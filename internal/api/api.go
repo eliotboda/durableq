@@ -16,8 +16,8 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/Eliot-2006/durableq"
-	"github.com/Eliot-2006/durableq/internal/metrics"
+	"github.com/eliotboda/durableq"
+	"github.com/eliotboda/durableq/internal/metrics"
 	"github.com/jackc/pgx/v5/pgconn"
 	"github.com/jackc/pgx/v5/pgxpool"
 	"github.com/prometheus/client_golang/prometheus"

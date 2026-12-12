@@ -33,5 +33,5 @@ CHAOS KEDAAutoscale            seed=44 pass=true faults=map[] drain=73.48s dupli
 --- PASS: TestKEDAAutoscale (185.03s)
 PASS
 REPORT bench/k8s/chaos/20261113T001148Z.json
-ok  	github.com/Eliot-2006/durableq/test/k8s	1179.604s
+ok  	github.com/eliotboda/durableq/test/k8s	1179.604s
 report: bench/k8s/chaos/20261113T001148Z.json

@@ -3,4 +3,4 @@ CHAOS RepeatedCrashRecovery    seed=42 pass=true faults=map[crash_recovery_cycle
 --- PASS: TestRepeatedCrashRecovery (169.36s)
 PASS
 REPORT bench/k8s/chaos/20261112T235033Z-recovery42.json
-ok  	github.com/Eliot-2006/durableq/test/k8s	169.674s
+ok  	github.com/eliotboda/durableq/test/k8s	169.674s

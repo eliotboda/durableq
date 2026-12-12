@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Eliot-2006/durableq/internal/testdb"
+	"github.com/eliotboda/durableq/internal/testdb"
 )
 
 func TestStatsAvoidsHistoryScan(t *testing.T) {

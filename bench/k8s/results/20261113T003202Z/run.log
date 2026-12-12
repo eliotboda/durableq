@@ -43,5 +43,5 @@ CHAOS BenchKEDA                seed=42 pass=true faults=map[] drain=74.98s dupli
 --- PASS: TestBenchKEDA (198.72s)
 PASS
 REPORT bench/k8s/results/20261113T003202Z/report.json
-ok  	github.com/Eliot-2006/durableq/test/k8s	950.378s
+ok  	github.com/eliotboda/durableq/test/k8s	950.378s
 results: bench/k8s/results/20261113T003202Z

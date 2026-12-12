@@ -10,7 +10,7 @@ web
 
 ## Stack
 
-Astro (static output) + TypeScript (strict) + Apache ECharts + hand-written SVG; npm; GitHub Pages at `https://eliot-2006.github.io/durableq/` (base path `/durableq/`). No backend, no analytics, no third-party CDN fonts.
+Astro (static output) + TypeScript (strict) + Apache ECharts + hand-written SVG; npm; GitHub Pages at `https://eliotboda.github.io/durableq/` (base path `/durableq/`). No backend, no analytics, no third-party CDN fonts.
 
 ## Users
 
@@ -39,7 +39,7 @@ Readers arrive from a README or CV link, often on a phone, usually for a few min
 
 ## Brand Commitments
 
-Name: DurableQ. Repo: `github.com/Eliot-2006/durableq`. MIT licence. No logo exists. Voice: plain, precise, first-person-plural-free technical prose; limits stated before strengths.
+Name: DurableQ. Repo: `github.com/eliotboda/durableq`. MIT licence. No logo exists. Voice: plain, precise, first-person-plural-free technical prose; limits stated before strengths.
 
 ## Evidence on Hand
 

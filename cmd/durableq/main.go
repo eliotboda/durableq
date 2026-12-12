@@ -18,11 +18,11 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/Eliot-2006/durableq"
-	"github.com/Eliot-2006/durableq/internal/api"
-	"github.com/Eliot-2006/durableq/internal/demo"
-	"github.com/Eliot-2006/durableq/internal/metrics"
-	"github.com/Eliot-2006/durableq/internal/migrate"
+	"github.com/eliotboda/durableq"
+	"github.com/eliotboda/durableq/internal/api"
+	"github.com/eliotboda/durableq/internal/demo"
+	"github.com/eliotboda/durableq/internal/metrics"
+	"github.com/eliotboda/durableq/internal/migrate"
 	"github.com/prometheus/client_golang/prometheus"
 )
 

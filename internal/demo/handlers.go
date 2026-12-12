@@ -10,8 +10,8 @@ import (
 
 	"github.com/jackc/pgx/v5"
 
-	"github.com/Eliot-2006/durableq"
-	"github.com/Eliot-2006/durableq/internal/failpoint"
+	"github.com/eliotboda/durableq"
+	"github.com/eliotboda/durableq/internal/failpoint"
 )
 
 // EffectPayload configures a demo.effect job.

@@ -9,8 +9,8 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/Eliot-2006/durableq"
-	"github.com/Eliot-2006/durableq/internal/migrate"
+	"github.com/eliotboda/durableq"
+	"github.com/eliotboda/durableq/internal/migrate"
 )
 
 // Schema is a fresh, migrated schema for one harness run, so runs never see

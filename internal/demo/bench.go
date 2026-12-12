@@ -15,7 +15,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/Eliot-2006/durableq"
+	"github.com/eliotboda/durableq"
 )
 
 // BenchConfig parameterizes `durableq bench` (PRD §11).
